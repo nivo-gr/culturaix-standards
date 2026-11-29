@@ -1,0 +1,24 @@
+CulturaIX Standards
+Copyright 2026 NIVO IKE
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party materials included in this distribution (for example XML schemas used in
+tests) keep their own licenses and copyright notices; each one is listed below.
+
+LIDO XML schema (test/xsd/lido-1.0/www.lido-schema.org/schema/v1.0/lido-v1.0.xsd, unmodified):
+  "Portions of this software may use a LIDO XML schema
+  Copyright (c) 2009-2010 ICOM-CIDOC for the Data Harvesting and Interchange Working Group.
+  These are licensed under the Creative Commons 3.0 Attribution-ShareAlike license."
+  LIDO: http://www.lido-schema.org
+  Licence: http://creativecommons.org/licenses/by-sa/3.0/
+
+W3C XML schemas (test/xsd/lido-1.0/www.w3.org/2001/xml.xsd, test/xsd/lido-1.0/www.w3.org/2001/03/xml.xsd,
+test/xsd/lido-1.0/www.w3.org/1999/xlink.xsd, unmodified):
+  Copyright (c) World Wide Web Consortium (W3C). Distributed under the W3C Software and
+  Document License: https://www.w3.org/copyright/software-license/
+
+Not distributed (fetched by the user for optional tests, see test/xsd/README.md): GML 3.1.1 and
+the SMIL 2.0 subset (Open Geospatial Consortium; test/xsd/fetch-ogc-gml.sh), the OAI-PMH oai_dc
+schema (Open Archives Initiative) and the Dublin Core simpledc20021212.xsd it imports (DCMI;
+both fetched by test/xsd/fetch-oai-dc.sh), and the CDWA Lite 1.1 schema (J. Paul Getty Trust).

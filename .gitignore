@@ -1,0 +1,11 @@
+# SPDX-License-Identifier: Apache-2.0
+# SPDX-FileCopyrightText: 2026 NIVO IKE
+
+node_modules/
+dist/
+coverage/
+*.tgz
+test/xsd/lido-1.0/schemas.opengis.net/
+# oai_dc + DCMI schemas: not distributed (owner decision 2026-11-28), fetched by test/xsd/fetch-oai-dc.sh
+test/xsd/oai_dc/www.openarchives.org/
+test/xsd/oai_dc/dublincore.org/

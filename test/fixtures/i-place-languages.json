@@ -1,0 +1,10 @@
+{
+  "id": "DEMO-0009",
+  "title": { "el": "Τεκμήριο με τόπους χωρίς ελληνικό όνομα" },
+  "objectType": "χάρτης",
+  "places": [
+    { "name": { "en": "Demo Town" } },
+    { "name": {}, "external": { "placeID": "PL-9" } },
+    { "name": { "el": "", "en": "" } }
+  ]
+}

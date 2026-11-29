@@ -1,0 +1,61 @@
+{
+  "id": "DEMO-0001",
+  "title": { "el": "Συνθετικός αμφορέας", "en": "Synthetic amphora" },
+  "modifiedAt": "2026-01-15T09:30:00.000Z",
+  "objectType": "αμφορέας",
+  "ektCategory": "Κεραμική",
+  "description": { "el": "Επινοημένο τεκμήριο για δοκιμές.", "en": "Invented object for tests." },
+  "publicDescription": { "el": "Δημόσια περιγραφή επίδειξης.", "en": "Public demo description." },
+  "inscription": { "el": "ΔΟΚΙΜΗ" },
+  "material": ["πηλός", "χρώμα"],
+  "technique": ["τροχήλατο", "ερυθρόμορφη"],
+  "creationDateDisplay": "περ. 1890-1900",
+  "earliestDate": "1890",
+  "latestDate": "1900",
+  "dimensions": [
+    { "type": "height", "unit": "cm", "value": 42 },
+    { "type": "diameter", "unit": "cm", "value": "28.5" },
+    { "dimensions_width": [{ "lang": "el", "text": "30 εκ." }] }
+  ],
+  "measurements": [
+    { "type": "weight", "value": "3.2", "unit": "kg" },
+    { "type": "height", "value": "42", "unit": "cm" }
+  ],
+  "measurementsDisplay": ["height: 42 cm", "χωρητικότητα περ. 5 λίτρα"],
+  "rights": "CC-BY-4.0",
+  "actors": [
+    {
+      "name": { "el": "Δοκιμαστικός Κεραμέας", "en": "Test Potter" },
+      "predicate": "P108i_was_produced_by",
+      "crmClass": "E21",
+      "external": { "viaf": "000000001", "wikidata": "Q0000001", "actorID": "A-1" }
+    },
+    {
+      "name": { "en": "Demo Workshop" },
+      "predicate": "P14i_performed",
+      "crmClass": "E74",
+      "external": { "viaf": "https://viaf.org/viaf/000000002", "wikidata": "https://www.wikidata.org/wiki/Q0000002" }
+    }
+  ],
+  "places": [
+    {
+      "name": { "el": "Πόλη Επίδειξης", "en": "Demo Town" },
+      "external": { "placeID": "http://vocab.getty.edu/tgn/0000001" }
+    },
+    { "name": { "el": "Εργαστήριο Δοκιμών" }, "external": { "placeID": "PL-7" } }
+  ],
+  "subjects": ["κεραμική", "καθημερινή ζωή"],
+  "resources": [
+    {
+      "id": "med-0001",
+      "url": "https://demo.example.org/api/v1/media-public/demo-museum/med-0001",
+      "mimeType": "image/jpeg",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "id": "med-0002",
+      "url": "https://demo.example.org/api/v1/media-public/demo-museum/med-0002",
+      "mimeType": "model/gltf-binary"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "//": "SPDX-License-Identifier: Apache-2.0 — Copyright 2026 NIVO IKE. Type-checks src AND test (used by jest and npm run typecheck); never emits, so tests never reach dist.",
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "noEmit": true,
+    "declaration": false,
+    "resolveJsonModule": true,
+    "types": ["node", "jest"]
+  },
+  "include": ["src/**/*.ts", "test/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

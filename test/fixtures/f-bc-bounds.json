@@ -1,0 +1,11 @@
+{
+  "id": "DEMO-0006",
+  "title": { "el": "Συνθετικό αγγείο π.Χ.", "en": "Synthetic BC vessel" },
+  "modifiedAt": "2026-04-01T08:00:00.000Z",
+  "objectType": "λήκυθος",
+  "creationDateDisplay": "480 π.Χ.",
+  "earliestDate": -480,
+  "latestDate": -470,
+  "technique": ["μελανόμορφη"],
+  "actors": [{ "name": { "el": "Εργαστήριο Επίδειξης" }, "predicate": "P14i_performed", "crmClass": "E74" }]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "DEMO-0005",
+  "title": { "el": "Πλαίσιο με διαστάσεις ως κείμενο" },
+  "modifiedAt": "not-a-date",
+  "objectType": "πλαίσιο",
+  "material": "ξύλο",
+  "technique": "σκαλιστό",
+  "earliestDate": "1820",
+  "dimensions": "  ύψος 30 εκ. & πλάτος 20 εκ.  ",
+  "measurements": [
+    { "type": "length", "value": "40" },
+    { "unit": "cm", "value": "5" },
+    { "dimensions_depth": [{ "lang": "el", "text": "3 εκ." }] }
+  ],
+  "measurementsDisplay": "βάρος 2 κιλά"
+}

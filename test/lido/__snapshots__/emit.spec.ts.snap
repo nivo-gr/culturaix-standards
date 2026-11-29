@@ -1,0 +1,1101 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`toLido a-full: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0001</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>αμφορέας</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Συνθετικός αμφορέας</lido:appellationValue>
+          <lido:appellationValue xml:lang="en">Synthetic amphora</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0001</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+      <lido:objectMeasurementsWrap>
+        <lido:objectMeasurementsSet>
+          <lido:objectMeasurements>
+            <lido:measurementsSet>
+              <lido:measurementType>height</lido:measurementType>
+              <lido:measurementUnit>cm</lido:measurementUnit>
+              <lido:measurementValue>42</lido:measurementValue>
+            </lido:measurementsSet>
+          </lido:objectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:objectMeasurements>
+            <lido:measurementsSet>
+              <lido:measurementType>diameter</lido:measurementType>
+              <lido:measurementUnit>cm</lido:measurementUnit>
+              <lido:measurementValue>28.5</lido:measurementValue>
+            </lido:measurementsSet>
+          </lido:objectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>width: 30 εκ.</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:objectMeasurements>
+            <lido:measurementsSet>
+              <lido:measurementType>weight</lido:measurementType>
+              <lido:measurementUnit>kg</lido:measurementUnit>
+              <lido:measurementValue>3.2</lido:measurementValue>
+            </lido:measurementsSet>
+          </lido:objectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>χωρητικότητα περ. 5 λίτρα</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+      </lido:objectMeasurementsWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventActor>
+            <lido:displayActorInRole xml:lang="el">Δοκιμαστικός Κεραμέας (δημιουργός)</lido:displayActorInRole>
+            <lido:actorInRole>
+              <lido:actor lido:type="person">
+          <lido:actorID lido:type="URI" lido:source="VIAF">https://viaf.org/viaf/000000001</lido:actorID>
+          <lido:actorID lido:type="URI" lido:source="Wikidata">https://www.wikidata.org/wiki/Q0000001</lido:actorID>
+          <lido:actorID lido:type="local">A-1</lido:actorID>
+                <lido:nameActorSet>
+            <lido:appellationValue xml:lang="el" lido:pref="preferred">Δοκιμαστικός Κεραμέας</lido:appellationValue>
+            <lido:appellationValue xml:lang="en">Test Potter</lido:appellationValue>
+                </lido:nameActorSet>
+              </lido:actor>
+              <lido:roleActor>
+                <lido:term xml:lang="el">δημιουργός</lido:term>
+                <lido:term xml:lang="en">creator</lido:term>
+              </lido:roleActor>
+            </lido:actorInRole>
+          </lido:eventActor>
+          <lido:eventActor>
+            <lido:displayActorInRole xml:lang="el">Demo Workshop (εκτελεστής)</lido:displayActorInRole>
+            <lido:actorInRole>
+              <lido:actor lido:type="group">
+          <lido:actorID lido:type="URI" lido:source="VIAF">https://viaf.org/viaf/000000002</lido:actorID>
+          <lido:actorID lido:type="URI" lido:source="Wikidata">https://www.wikidata.org/wiki/Q0000002</lido:actorID>
+                <lido:nameActorSet>
+            <lido:appellationValue xml:lang="en" lido:pref="preferred">Demo Workshop</lido:appellationValue>
+                </lido:nameActorSet>
+              </lido:actor>
+              <lido:roleActor>
+                <lido:term xml:lang="el">εκτελεστής</lido:term>
+                <lido:term xml:lang="en">performer</lido:term>
+              </lido:roleActor>
+            </lido:actorInRole>
+          </lido:eventActor>
+          <lido:eventDate>
+            <lido:displayDate>περ. 1890-1900</lido:displayDate>
+            <lido:date>
+              <lido:earliestDate>1890</lido:earliestDate>
+              <lido:latestDate>1900</lido:latestDate>
+            </lido:date>
+          </lido:eventDate>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI" lido:source="TGN">http://vocab.getty.edu/tgn/0000001</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Πόλη Επίδειξης</lido:appellationValue>
+                <lido:appellationValue xml:lang="en">Demo Town</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="local">PL-7</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Εργαστήριο Δοκιμών</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventMaterialsTech>
+            <lido:displayMaterialsTech>πηλός</lido:displayMaterialsTech>
+            <lido:displayMaterialsTech>χρώμα</lido:displayMaterialsTech>
+            <lido:displayMaterialsTech>τροχήλατο</lido:displayMaterialsTech>
+            <lido:displayMaterialsTech>ερυθρόμορφη</lido:displayMaterialsTech>
+            <lido:materialsTech>
+              <lido:termMaterialsTech lido:type="material">
+                <lido:term>πηλός</lido:term>
+              </lido:termMaterialsTech>
+              <lido:termMaterialsTech lido:type="material">
+                <lido:term>χρώμα</lido:term>
+              </lido:termMaterialsTech>
+              <lido:termMaterialsTech lido:type="technique">
+                <lido:term>τροχήλατο</lido:term>
+              </lido:termMaterialsTech>
+              <lido:termMaterialsTech lido:type="technique">
+                <lido:term>ερυθρόμορφη</lido:term>
+              </lido:termMaterialsTech>
+            </lido:materialsTech>
+          </lido:eventMaterialsTech>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+    <lido:objectRelationWrap>
+      <lido:subjectWrap>
+        <lido:subjectSet>
+          <lido:displaySubject>Επινοημένο τεκμήριο για δοκιμές.</lido:displaySubject>
+        </lido:subjectSet>
+        <lido:subjectSet>
+          <lido:subject>
+            <lido:subjectConcept>
+              <lido:term>κεραμική</lido:term>
+            </lido:subjectConcept>
+          </lido:subject>
+        </lido:subjectSet>
+        <lido:subjectSet>
+          <lido:subject>
+            <lido:subjectConcept>
+              <lido:term>καθημερινή ζωή</lido:term>
+            </lido:subjectConcept>
+          </lido:subject>
+        </lido:subjectSet>
+      </lido:subjectWrap>
+    </lido:objectRelationWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term>CC-BY-4.0</lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0001</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+      <lido:recordInfoSet>
+        <lido:recordMetadataDate>2026-01-15T09:30:00.000Z</lido:recordMetadataDate>
+      </lido:recordInfoSet>
+    </lido:recordWrap>
+    <lido:resourceWrap>
+      <lido:resourceSet>
+        <lido:resourceID lido:type="local">med-0001</lido:resourceID>
+        <lido:resourceRepresentation lido:type="image_master">
+          <lido:linkResource lido:formatResource="image/jpeg">https://demo.example.org/api/v1/media-public/demo-museum/med-0001</lido:linkResource>
+        </lido:resourceRepresentation>
+        <lido:resourceType>
+          <lido:term>image</lido:term>
+        </lido:resourceType>
+        <lido:rightsResource>
+          <lido:rightsType>
+            <lido:term>CC-BY-4.0</lido:term>
+          </lido:rightsType>
+        </lido:rightsResource>
+      </lido:resourceSet>
+      <lido:resourceSet>
+        <lido:resourceID lido:type="local">med-0002</lido:resourceID>
+        <lido:resourceRepresentation lido:type="3d_master">
+          <lido:linkResource lido:formatResource="model/gltf-binary">https://demo.example.org/api/v1/media-public/demo-museum/med-0002</lido:linkResource>
+        </lido:resourceRepresentation>
+        <lido:resourceType>
+          <lido:term>3d</lido:term>
+        </lido:resourceType>
+      </lido:resourceSet>
+    </lido:resourceWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido b-english-only: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0002</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>print</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="en">English-only print</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0002</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventActor>
+            <lido:displayActorInRole xml:lang="el">Unknown Engraver (δημιουργός)</lido:displayActorInRole>
+            <lido:actorInRole>
+              <lido:actor lido:type="person">
+                <lido:nameActorSet>
+            <lido:appellationValue xml:lang="en" lido:pref="preferred">Unknown Engraver</lido:appellationValue>
+                </lido:nameActorSet>
+              </lido:actor>
+              <lido:roleActor>
+                <lido:term xml:lang="el">δημιουργός</lido:term>
+                <lido:term xml:lang="en">creator</lido:term>
+              </lido:roleActor>
+            </lido:actorInRole>
+          </lido:eventActor>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term>public-domain</lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0002</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+      <lido:recordInfoSet>
+        <lido:recordMetadataDate>2026-02-01T00:00:00.000Z</lido:recordMetadataDate>
+      </lido:recordInfoSet>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido c-nearly-empty: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0003</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term></lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el"></lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0003</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0003</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido d-special-chars: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0004 &amp; &lt;x&gt;</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>κύπελλο &amp; πιατάκι</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Κύπελλο «Α&amp;Β» &lt;δοκιμή&gt; &quot;εισαγωγικά&quot; 'απόστροφος' 🏛️🚢</lido:appellationValue>
+          <lido:appellationValue xml:lang="en">Cup &quot;A &amp; B&quot; &lt;test&gt; 'it's' 🎨</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0004 &amp; &lt;x&gt;</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventActor>
+            <lido:displayActorInRole xml:lang="el">Ζωγράφος «Ο Δοκιμαστής» &amp; Σία (δημιουργός)</lido:displayActorInRole>
+            <lido:actorInRole>
+              <lido:actor lido:type="person">
+          <lido:actorID lido:type="local">A&lt;&amp;&gt;&quot;'</lido:actorID>
+                <lido:nameActorSet>
+            <lido:appellationValue xml:lang="el" lido:pref="preferred">Ζωγράφος «Ο Δοκιμαστής» &amp; Σία</lido:appellationValue>
+                </lido:nameActorSet>
+              </lido:actor>
+              <lido:roleActor>
+                <lido:term xml:lang="el">δημιουργός</lido:term>
+                <lido:term xml:lang="en">creator</lido:term>
+              </lido:roleActor>
+            </lido:actorInRole>
+          </lido:eventActor>
+          <lido:eventDate>
+            <lido:displayDate>1900 &amp; μετά</lido:displayDate>
+          </lido:eventDate>
+          <lido:eventPlace>
+            <lido:place>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Τόπος &lt;&amp;&gt;</lido:appellationValue>
+                <lido:appellationValue xml:lang="en">Place 'quoted'</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventMaterialsTech>
+            <lido:displayMaterialsTech>πορσελάνη &amp; χρυσός</lido:displayMaterialsTech>
+            <lido:displayMaterialsTech>ζωγραφική &lt;χειροποίητη&gt;</lido:displayMaterialsTech>
+            <lido:materialsTech>
+              <lido:termMaterialsTech lido:type="material">
+                <lido:term>πορσελάνη &amp; χρυσός</lido:term>
+              </lido:termMaterialsTech>
+              <lido:termMaterialsTech lido:type="technique">
+                <lido:term>ζωγραφική &lt;χειροποίητη&gt;</lido:term>
+              </lido:termMaterialsTech>
+            </lido:materialsTech>
+          </lido:eventMaterialsTech>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+    <lido:objectRelationWrap>
+      <lido:subjectWrap>
+        <lido:subjectSet>
+          <lido:displaySubject>Περιγραφή με &amp; &lt; &gt; &quot; ' και emoji 😀</lido:displaySubject>
+        </lido:subjectSet>
+        <lido:subjectSet>
+          <lido:subject>
+            <lido:subjectConcept>
+              <lido:term>θέμα &amp; &lt;ετικέτα&gt;</lido:term>
+            </lido:subjectConcept>
+          </lido:subject>
+        </lido:subjectSet>
+      </lido:subjectWrap>
+    </lido:objectRelationWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term>© Demo Museum &quot;all rights&quot; &amp; &lt;reserved&gt;</lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0004 &amp; &lt;x&gt;</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+      <lido:recordInfoSet>
+        <lido:recordMetadataDate>2026-03-10T12:00:00.000Z</lido:recordMetadataDate>
+      </lido:recordInfoSet>
+    </lido:recordWrap>
+    <lido:resourceWrap>
+      <lido:resourceSet>
+        <lido:resourceID lido:type="local">med-0004</lido:resourceID>
+        <lido:resourceRepresentation lido:type="document_master">
+          <lido:linkResource lido:formatResource="application/pdf">https://demo.example.org/api/v1/media-public/demo-museum/med-0004</lido:linkResource>
+        </lido:resourceRepresentation>
+        <lido:resourceType>
+          <lido:term>document</lido:term>
+        </lido:resourceType>
+        <lido:rightsResource>
+          <lido:rightsType>
+            <lido:term>CC BY-SA &amp; &quot;other&quot;</lido:term>
+          </lido:rightsType>
+        </lido:rightsResource>
+      </lido:resourceSet>
+    </lido:resourceWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido e-dimension-text: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0005</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>πλαίσιο</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Πλαίσιο με διαστάσεις ως κείμενο</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0005</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+      <lido:objectMeasurementsWrap>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>ύψος 30 εκ. &amp; πλάτος 20 εκ.</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>length: 40</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>5 cm</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>depth: 3 εκ.</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>βάρος 2 κιλά</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+      </lido:objectMeasurementsWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventDate>
+            <lido:date>
+              <lido:earliestDate>1820</lido:earliestDate>
+            </lido:date>
+          </lido:eventDate>
+          <lido:eventMaterialsTech>
+            <lido:displayMaterialsTech>ξύλο</lido:displayMaterialsTech>
+            <lido:displayMaterialsTech>σκαλιστό</lido:displayMaterialsTech>
+            <lido:materialsTech>
+              <lido:termMaterialsTech lido:type="material">
+                <lido:term>ξύλο</lido:term>
+              </lido:termMaterialsTech>
+              <lido:termMaterialsTech lido:type="technique">
+                <lido:term>σκαλιστό</lido:term>
+              </lido:termMaterialsTech>
+            </lido:materialsTech>
+          </lido:eventMaterialsTech>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0005</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido f-bc-bounds: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0006</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>λήκυθος</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Συνθετικό αγγείο π.Χ.</lido:appellationValue>
+          <lido:appellationValue xml:lang="en">Synthetic BC vessel</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0006</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventActor>
+            <lido:displayActorInRole xml:lang="el">Εργαστήριο Επίδειξης (εκτελεστής)</lido:displayActorInRole>
+            <lido:actorInRole>
+              <lido:actor lido:type="group">
+                <lido:nameActorSet>
+            <lido:appellationValue xml:lang="el" lido:pref="preferred">Εργαστήριο Επίδειξης</lido:appellationValue>
+                </lido:nameActorSet>
+              </lido:actor>
+              <lido:roleActor>
+                <lido:term xml:lang="el">εκτελεστής</lido:term>
+                <lido:term xml:lang="en">performer</lido:term>
+              </lido:roleActor>
+            </lido:actorInRole>
+          </lido:eventActor>
+          <lido:eventDate>
+            <lido:displayDate>480 π.Χ.</lido:displayDate>
+            <lido:date>
+              <lido:earliestDate>-480</lido:earliestDate>
+              <lido:latestDate>-470</lido:latestDate>
+            </lido:date>
+          </lido:eventDate>
+          <lido:eventMaterialsTech>
+            <lido:displayMaterialsTech>μελανόμορφη</lido:displayMaterialsTech>
+            <lido:materialsTech>
+              <lido:termMaterialsTech lido:type="technique">
+                <lido:term>μελανόμορφη</lido:term>
+              </lido:termMaterialsTech>
+            </lido:materialsTech>
+          </lido:eventMaterialsTech>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0006</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+      <lido:recordInfoSet>
+        <lido:recordMetadataDate>2026-04-01T08:00:00.000Z</lido:recordMetadataDate>
+      </lido:recordInfoSet>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido g-nameless-actor-forbidden-chars: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0007</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>εργαλείο</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Ανώνυμος δημιουργός 😀</lido:appellationValue>
+          <lido:appellationValue xml:lang="en">Nameless actor</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0007</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+      <lido:objectMeasurementsWrap>
+        <lido:objectMeasurementsSet>
+          <lido:displayObjectMeasurements>width: 100 cm</lido:displayObjectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:objectMeasurements>
+            <lido:measurementsSet>
+              <lido:measurementType>height</lido:measurementType>
+              <lido:measurementUnit>cm</lido:measurementUnit>
+              <lido:measurementValue>30 εκ.</lido:measurementValue>
+            </lido:measurementsSet>
+          </lido:objectMeasurements>
+        </lido:objectMeasurementsSet>
+        <lido:objectMeasurementsSet>
+          <lido:objectMeasurements>
+            <lido:measurementsSet>
+              <lido:measurementType>depth</lido:measurementType>
+              <lido:measurementUnit>cm</lido:measurementUnit>
+              <lido:measurementValue>12,5</lido:measurementValue>
+            </lido:measurementsSet>
+          </lido:objectMeasurements>
+        </lido:objectMeasurementsSet>
+      </lido:objectMeasurementsWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventActor>
+            <lido:displayActorInRole xml:lang="el">Εργαστήριο Επίδειξης (εκτελεστής)</lido:displayActorInRole>
+            <lido:actorInRole>
+              <lido:actor lido:type="group">
+                <lido:nameActorSet>
+            <lido:appellationValue xml:lang="el" lido:pref="preferred">Εργαστήριο Επίδειξης</lido:appellationValue>
+                </lido:nameActorSet>
+              </lido:actor>
+              <lido:roleActor>
+                <lido:term xml:lang="el">εκτελεστής</lido:term>
+                <lido:term xml:lang="en">performer</lido:term>
+              </lido:roleActor>
+            </lido:actorInRole>
+          </lido:eventActor>
+          <lido:eventDate>
+            <lido:date>
+              <lido:earliestDate>-1</lido:earliestDate>
+              <lido:latestDate>0</lido:latestDate>
+            </lido:date>
+          </lido:eventDate>
+          <lido:eventMaterialsTech>
+            <lido:displayMaterialsTech>σίδηρος</lido:displayMaterialsTech>
+            <lido:displayMaterialsTech>σφυρήλατο</lido:displayMaterialsTech>
+            <lido:materialsTech>
+              <lido:termMaterialsTech lido:type="material">
+                <lido:term>σίδηρος</lido:term>
+              </lido:termMaterialsTech>
+              <lido:termMaterialsTech lido:type="technique">
+                <lido:term>σφυρήλατο</lido:term>
+              </lido:termMaterialsTech>
+            </lido:materialsTech>
+          </lido:eventMaterialsTech>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+    <lido:objectRelationWrap>
+      <lido:subjectWrap>
+        <lido:subjectSet>
+          <lido:displaySubject>Περιγραφή με	tab</lido:displaySubject>
+        </lido:subjectSet>
+      </lido:subjectWrap>
+    </lido:objectRelationWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0007</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+      <lido:recordInfoSet>
+        <lido:recordMetadataDate>2026-04-07T00:00:00.000Z</lido:recordMetadataDate>
+      </lido:recordInfoSet>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido h-zero-year: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0008</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>νόμισμα</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Τεκμήριο του έτους 0</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0008</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventDate>
+            <lido:date>
+              <lido:earliestDate>0</lido:earliestDate>
+            </lido:date>
+          </lido:eventDate>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0008</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+      <lido:recordInfoSet>
+        <lido:recordMetadataDate>2026-04-08T00:00:00.000Z</lido:recordMetadataDate>
+      </lido:recordInfoSet>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido i-place-languages: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0009</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>χάρτης</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Τεκμήριο με τόπους χωρίς ελληνικό όνομα</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0009</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventPlace>
+            <lido:place>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="en" lido:pref="preferred">Demo Town</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="local">PL-9</lido:placeID>
+            </lido:place>
+          </lido:eventPlace>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0009</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;
+
+exports[`toLido j-place-sources: snapshot, well-formed, no undefined/null text 1`] = `
+"<lido:lido xmlns:lido="http://www.lido-schema.org"
+           xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+           xsi:schemaLocation="http://www.lido-schema.org http://www.lido-schema.org/schema/v1.0/lido-v1.0.xsd">
+  <lido:lidoRecID lido:type="local">DEMO-0010</lido:lidoRecID>
+  <lido:descriptiveMetadata xml:lang="el">
+    <lido:objectClassificationWrap>
+      <lido:objectWorkTypeWrap>
+        <lido:objectWorkType>
+          <lido:term>χάρτης</lido:term>
+        </lido:objectWorkType>
+      </lido:objectWorkTypeWrap>
+    </lido:objectClassificationWrap>
+    <lido:objectIdentificationWrap>
+      <lido:titleWrap>
+        <lido:titleSet>
+          <lido:appellationValue xml:lang="el">Τεκμήριο με τόπους από διάφορα λεξιλόγια</lido:appellationValue>
+          <lido:appellationValue xml:lang="en">Object with places from several vocabularies</lido:appellationValue>
+        </lido:titleSet>
+      </lido:titleWrap>
+      <lido:repositoryWrap>
+        <lido:repositorySet>
+          <lido:repositoryName>
+            <lido:legalBodyName>
+              <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+            </lido:legalBodyName>
+          </lido:repositoryName>
+          <lido:workID lido:type="inventory-number">DEMO-0010</lido:workID>
+        </lido:repositorySet>
+      </lido:repositoryWrap>
+    </lido:objectIdentificationWrap>
+    <lido:eventWrap>
+      <lido:eventSet>
+        <lido:event>
+          <lido:eventType>
+            <lido:term>Production</lido:term>
+          </lido:eventType>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI" lido:source="TGN">https://vocab.getty.edu/tgn/7001393</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Τόπος TGN</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI" lido:source="Wikidata">https://www.wikidata.org/wiki/Q1524</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Τόπος Wikidata</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI" lido:source="Wikidata">http://www.wikidata.org/entity/Q41</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="en" lido:pref="preferred">Wikidata entity place</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI">https://gazetteer.example.org/place/264371</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="en" lido:pref="preferred">Demo gazetteer place</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI" lido:source="TGN">https://tgn-mirror.example.org/7001393</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Δηλωμένο TGN</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI">http://vocab.getty.edu/aat/300000000</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Όρος AAT</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="URI">https://vocab.getty.edu.example.com/tgn/1</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Πλαστός host</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+          <lido:eventPlace>
+            <lido:place>
+            <lido:placeID lido:type="local">PL-11</lido:placeID>
+              <lido:namePlaceSet>
+                <lido:appellationValue xml:lang="el" lido:pref="preferred">Τοπικό με σημαία</lido:appellationValue>
+              </lido:namePlaceSet>
+            </lido:place>
+          </lido:eventPlace>
+        </lido:event>
+      </lido:eventSet>
+    </lido:eventWrap>
+  </lido:descriptiveMetadata>
+  <lido:administrativeMetadata xml:lang="el">
+    <lido:rightsWorkWrap>
+      <lido:rightsWorkSet>
+        <lido:rightsType>
+          <lido:term></lido:term>
+        </lido:rightsType>
+      </lido:rightsWorkSet>
+    </lido:rightsWorkWrap>
+    <lido:recordWrap>
+      <lido:recordID lido:type="local">DEMO-0010</lido:recordID>
+      <lido:recordType>
+        <lido:term>item</lido:term>
+      </lido:recordType>
+      <lido:recordSource>
+        <lido:legalBodyName>
+          <lido:appellationValue>Μουσείο Επίδειξης</lido:appellationValue>
+        </lido:legalBodyName>
+      </lido:recordSource>
+    </lido:recordWrap>
+  </lido:administrativeMetadata>
+</lido:lido>"
+`;

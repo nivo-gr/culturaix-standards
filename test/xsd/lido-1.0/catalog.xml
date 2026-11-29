@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<!DOCTYPE catalog PUBLIC "-//OASIS//DTD Entity Resolution XML Catalog V1.0//EN" "http://www.oasis-open.org/committees/entity/release/1.0/catalog.dtd">
+<!-- SPDX-License-Identifier: Apache-2.0
+     Copyright 2026 NIVO IKE
+     Offline XML catalog for the LIDO 1.0 schema set (used by test/xsd/exporters.xsd.spec.ts).
+     Maps every remote schemaLocation reached from lido-v1.0.xsd onto the local mirror below.
+     Usage: set XML_CATALOG_FILES to this file, then run xmllint with the noout, nonet and catalogs
+     options and the schema lido-offline.xsd (see ../README.md). -->
+<catalog xmlns="urn:oasis:names:tc:entity:xmlns:xml:catalog">
+  <rewriteSystem systemIdStartString="http://www.lido-schema.org/" rewritePrefix="www.lido-schema.org/"/>
+  <rewriteURI uriStartString="http://www.lido-schema.org/" rewritePrefix="www.lido-schema.org/"/>
+  <rewriteSystem systemIdStartString="http://schemas.opengis.net/" rewritePrefix="schemas.opengis.net/"/>
+  <rewriteURI uriStartString="http://schemas.opengis.net/" rewritePrefix="schemas.opengis.net/"/>
+  <rewriteSystem systemIdStartString="http://www.w3.org/2001/" rewritePrefix="www.w3.org/2001/"/>
+  <rewriteURI uriStartString="http://www.w3.org/2001/" rewritePrefix="www.w3.org/2001/"/>
+  <rewriteSystem systemIdStartString="http://www.w3.org/1999/xlink.xsd" rewritePrefix="www.w3.org/1999/xlink.xsd"/>
+  <rewriteURI uriStartString="http://www.w3.org/1999/xlink.xsd" rewritePrefix="www.w3.org/1999/xlink.xsd"/>
+</catalog>

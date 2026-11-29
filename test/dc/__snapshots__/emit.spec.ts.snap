@@ -1,0 +1,271 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`toDublinCoreElements / toDublinCore a-full: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Συνθετικός αμφορέας</dc:title>
+          <dc:identifier>DEMO-0001</dc:identifier>
+          <dc:type>Κεραμική</dc:type>
+          <dc:description>Επινοημένο τεκμήριο για δοκιμές.</dc:description>
+          <dc:date>περ. 1890-1900</dc:date>
+          <dc:rights>CC-BY-4.0</dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore a-full: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Συνθετικός αμφορέας</dc:title>
+          <dc:identifier>DEMO-0001</dc:identifier>
+          <dc:type>Κεραμική</dc:type>
+          <dc:description>Επινοημένο τεκμήριο για δοκιμές.</dc:description>
+          <dc:date>περ. 1890-1900</dc:date>
+          <dc:rights>CC-BY-4.0</dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore b-english-only: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>English-only print</dc:title>
+          <dc:identifier>DEMO-0002</dc:identifier>
+          <dc:type>print</dc:type>
+          <dc:description>A description in English only.</dc:description>
+          <dc:date></dc:date>
+          <dc:rights>public-domain</dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore b-english-only: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>English-only print</dc:title>
+          <dc:identifier>DEMO-0002</dc:identifier>
+          <dc:type>print</dc:type>
+          <dc:description>A description in English only.</dc:description>
+          <dc:date></dc:date>
+          <dc:rights>public-domain</dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore c-nearly-empty: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title></dc:title>
+          <dc:identifier>DEMO-0003</dc:identifier>
+          <dc:type></dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore c-nearly-empty: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title></dc:title>
+          <dc:identifier>DEMO-0003</dc:identifier>
+          <dc:type></dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore d-special-chars: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Κύπελλο «Α&amp;Β» &lt;δοκιμή&gt; &quot;εισαγωγικά&quot; 'απόστροφος' 🏛️🚢</dc:title>
+          <dc:identifier>DEMO-0004 &amp; &lt;x&gt;</dc:identifier>
+          <dc:type>κύπελλο &amp; πιατάκι</dc:type>
+          <dc:description>Περιγραφή με &amp; &lt; &gt; &quot; ' και emoji 😀</dc:description>
+          <dc:date>1900 &amp; μετά</dc:date>
+          <dc:rights>© Demo Museum &quot;all rights&quot; &amp; &lt;reserved&gt;</dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore d-special-chars: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Κύπελλο «Α&amp;Β» &lt;δοκιμή&gt; &quot;εισαγωγικά&quot; 'απόστροφος' 🏛️🚢</dc:title>
+          <dc:identifier>DEMO-0004 &amp; &lt;x&gt;</dc:identifier>
+          <dc:type>κύπελλο &amp; πιατάκι</dc:type>
+          <dc:description>Περιγραφή με &amp; &lt; &gt; &quot; ' και emoji 😀</dc:description>
+          <dc:date>1900 &amp; μετά</dc:date>
+          <dc:rights>© Demo Museum &quot;all rights&quot; &amp; &lt;reserved&gt;</dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore e-dimension-text: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Πλαίσιο με διαστάσεις ως κείμενο</dc:title>
+          <dc:identifier>DEMO-0005</dc:identifier>
+          <dc:type>πλαίσιο</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore e-dimension-text: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Πλαίσιο με διαστάσεις ως κείμενο</dc:title>
+          <dc:identifier>DEMO-0005</dc:identifier>
+          <dc:type>πλαίσιο</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore f-bc-bounds: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Συνθετικό αγγείο π.Χ.</dc:title>
+          <dc:identifier>DEMO-0006</dc:identifier>
+          <dc:type>λήκυθος</dc:type>
+          <dc:description></dc:description>
+          <dc:date>480 π.Χ.</dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore f-bc-bounds: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Συνθετικό αγγείο π.Χ.</dc:title>
+          <dc:identifier>DEMO-0006</dc:identifier>
+          <dc:type>λήκυθος</dc:type>
+          <dc:description></dc:description>
+          <dc:date>480 π.Χ.</dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore g-nameless-actor-forbidden-chars: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Ανώνυμος δημιουργός 😀</dc:title>
+          <dc:identifier>DEMO-0007</dc:identifier>
+          <dc:type>εργαλείο</dc:type>
+          <dc:description>Περιγραφή με	tab</dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore g-nameless-actor-forbidden-chars: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Ανώνυμος δημιουργός 😀</dc:title>
+          <dc:identifier>DEMO-0007</dc:identifier>
+          <dc:type>εργαλείο</dc:type>
+          <dc:description>Περιγραφή με	tab</dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore h-zero-year: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Τεκμήριο του έτους 0</dc:title>
+          <dc:identifier>DEMO-0008</dc:identifier>
+          <dc:type>νόμισμα</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore h-zero-year: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Τεκμήριο του έτους 0</dc:title>
+          <dc:identifier>DEMO-0008</dc:identifier>
+          <dc:type>νόμισμα</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore i-place-languages: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Τεκμήριο με τόπους χωρίς ελληνικό όνομα</dc:title>
+          <dc:identifier>DEMO-0009</dc:identifier>
+          <dc:type>χάρτης</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore i-place-languages: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Τεκμήριο με τόπους χωρίς ελληνικό όνομα</dc:title>
+          <dc:identifier>DEMO-0009</dc:identifier>
+          <dc:type>χάρτης</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore j-place-sources: snapshot of the elements and the full document: document 1`] = `
+"<oai_dc:dc xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/"
+                   xmlns:dc="http://purl.org/dc/elements/1.1/"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>Τεκμήριο με τόπους από διάφορα λεξιλόγια</dc:title>
+          <dc:identifier>DEMO-0010</dc:identifier>
+          <dc:type>χάρτης</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>
+        </oai_dc:dc>"
+`;
+
+exports[`toDublinCoreElements / toDublinCore j-place-sources: snapshot of the elements and the full document: elements 1`] = `
+"<dc:title>Τεκμήριο με τόπους από διάφορα λεξιλόγια</dc:title>
+          <dc:identifier>DEMO-0010</dc:identifier>
+          <dc:type>χάρτης</dc:type>
+          <dc:description></dc:description>
+          <dc:date></dc:date>
+          <dc:rights></dc:rights>
+          <dc:source>Μουσείο Επίδειξης</dc:source>
+          <dc:language>el</dc:language>"
+`;

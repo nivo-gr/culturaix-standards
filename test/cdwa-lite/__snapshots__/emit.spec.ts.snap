@@ -1,0 +1,642 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`toCdwaLite a-full: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>αμφορέας</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Συνθετικός αμφορέας</cdwalite:title>
+      </cdwalite:titleSet>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="en">Synthetic amphora</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Δοκιμαστικός Κεραμέας, Demo Workshop</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Δοκιμαστικός Κεραμέας</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Demo Workshop</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>εκτελεστής</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMeasurements>height: 42 cm; diameter: 28.5 cm; width: 30 εκ.; weight: 3.2 kg; χωρητικότητα περ. 5 λίτρα</cdwalite:displayMeasurements>
+    <cdwalite:indexingMeasurementsWrap>
+      <cdwalite:indexingMeasurementsSet>
+        <cdwalite:measurementsSet cdwalite:unit="cm" cdwalite:type="height" cdwalite:value="42"/>
+      </cdwalite:indexingMeasurementsSet>
+      <cdwalite:indexingMeasurementsSet>
+        <cdwalite:measurementsSet cdwalite:unit="cm" cdwalite:type="diameter" cdwalite:value="28.5"/>
+      </cdwalite:indexingMeasurementsSet>
+      <cdwalite:indexingMeasurementsSet>
+        <cdwalite:measurementsSet cdwalite:unit="kg" cdwalite:type="weight" cdwalite:value="3.2"/>
+      </cdwalite:indexingMeasurementsSet>
+    </cdwalite:indexingMeasurementsWrap>
+    <cdwalite:displayMaterialsTech>πηλός, χρώμα, τροχήλατο, ερυθρόμορφη</cdwalite:displayMaterialsTech>
+    <cdwalite:indexingMaterialsTechWrap>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="material">
+        <cdwalite:termMaterialsTech>πηλός</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="material">
+        <cdwalite:termMaterialsTech>χρώμα</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="technique">
+        <cdwalite:termMaterialsTech>τροχήλατο</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="technique">
+        <cdwalite:termMaterialsTech>ερυθρόμορφη</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+    </cdwalite:indexingMaterialsTechWrap>
+    <cdwalite:displayCreationDate>περ. 1890-1900</cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate>1890</cdwalite:earliestDate>
+        <cdwalite:latestDate>1900</cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0001</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+    <cdwalite:indexingSubjectWrap>
+      <cdwalite:indexingSubjectSet>
+        <cdwalite:subjectTerm>Επινοημένο τεκμήριο για δοκιμές.</cdwalite:subjectTerm>
+        <cdwalite:subjectTerm>Invented object for tests.</cdwalite:subjectTerm>
+      </cdwalite:indexingSubjectSet>
+    </cdwalite:indexingSubjectWrap>
+    <cdwalite:classWrap>
+      <cdwalite:classification>Κεραμική</cdwalite:classification>
+    </cdwalite:classWrap>
+    <cdwalite:descriptiveNoteWrap>
+      <cdwalite:descriptiveNoteSet>
+        <cdwalite:descriptiveNote>Δημόσια περιγραφή επίδειξης.</cdwalite:descriptiveNote>
+      </cdwalite:descriptiveNoteSet>
+      <cdwalite:descriptiveNoteSet>
+        <cdwalite:descriptiveNote>Public demo description.</cdwalite:descriptiveNote>
+      </cdwalite:descriptiveNoteSet>
+    </cdwalite:descriptiveNoteWrap>
+    <cdwalite:inscriptionsWrap>
+      <cdwalite:inscriptions>ΔΟΚΙΜΗ</cdwalite:inscriptions>
+    </cdwalite:inscriptionsWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:rightsWork>CC-BY-4.0</cdwalite:rightsWork>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0001</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+      <cdwalite:recordInfoWrap>
+        <cdwalite:recordMetadataDate cdwalite:type="modified">2026-01-15T09:30:00.000Z</cdwalite:recordMetadataDate>
+      </cdwalite:recordInfoWrap>
+    </cdwalite:recordWrap>
+    <cdwalite:resourceWrap>
+      <cdwalite:resourceSet>
+        <cdwalite:linkResource cdwalite:type="image_master" cdwalite:formatResource="image/jpeg">https://demo.example.org/api/v1/media-public/demo-museum/med-0001</cdwalite:linkResource>
+        <cdwalite:resourceID cdwalite:type="local">med-0001</cdwalite:resourceID>
+        <cdwalite:resourceType>image</cdwalite:resourceType>
+        <cdwalite:rightsResource>CC-BY-4.0</cdwalite:rightsResource>
+      </cdwalite:resourceSet>
+      <cdwalite:resourceSet>
+        <cdwalite:linkResource cdwalite:type="3d_master" cdwalite:formatResource="model/gltf-binary">https://demo.example.org/api/v1/media-public/demo-museum/med-0002</cdwalite:linkResource>
+        <cdwalite:resourceID cdwalite:type="local">med-0002</cdwalite:resourceID>
+        <cdwalite:resourceType>3d</cdwalite:resourceType>
+      </cdwalite:resourceSet>
+    </cdwalite:resourceWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite b-english-only: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>print</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="en" cdwalite:pref="preferred">English-only print</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Unknown Engraver</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Unknown Engraver</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech></cdwalite:displayMaterialsTech>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate></cdwalite:earliestDate>
+        <cdwalite:latestDate></cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0002</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+    <cdwalite:indexingSubjectWrap>
+      <cdwalite:indexingSubjectSet>
+        <cdwalite:subjectTerm>A description in English only.</cdwalite:subjectTerm>
+      </cdwalite:indexingSubjectSet>
+    </cdwalite:indexingSubjectWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:rightsWork>public-domain</cdwalite:rightsWork>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0002</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+      <cdwalite:recordInfoWrap>
+        <cdwalite:recordMetadataDate cdwalite:type="modified">2026-02-01T00:00:00.000Z</cdwalite:recordMetadataDate>
+      </cdwalite:recordInfoWrap>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite c-nearly-empty: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType></cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title></cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Άγνωστος</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Άγνωστος</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech></cdwalite:displayMaterialsTech>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate></cdwalite:earliestDate>
+        <cdwalite:latestDate></cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0003</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0003</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite d-special-chars: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>κύπελλο &amp; πιατάκι</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Κύπελλο «Α&amp;Β» &lt;δοκιμή&gt; &quot;εισαγωγικά&quot; &apos;απόστροφος&apos; 🏛️🚢</cdwalite:title>
+      </cdwalite:titleSet>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="en">Cup &quot;A &amp; B&quot; &lt;test&gt; &apos;it&apos;s&apos; 🎨</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Ζωγράφος «Ο Δοκιμαστής» &amp; Σία</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Ζωγράφος «Ο Δοκιμαστής» &amp; Σία</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech>πορσελάνη &amp; χρυσός, ζωγραφική &lt;χειροποίητη&gt;</cdwalite:displayMaterialsTech>
+    <cdwalite:indexingMaterialsTechWrap>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="material">
+        <cdwalite:termMaterialsTech>πορσελάνη &amp; χρυσός</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="technique">
+        <cdwalite:termMaterialsTech>ζωγραφική &lt;χειροποίητη&gt;</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+    </cdwalite:indexingMaterialsTechWrap>
+    <cdwalite:displayCreationDate>1900 &amp; μετά</cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate></cdwalite:earliestDate>
+        <cdwalite:latestDate></cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0004 &amp; &lt;x&gt;</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+    <cdwalite:indexingSubjectWrap>
+      <cdwalite:indexingSubjectSet>
+        <cdwalite:subjectTerm>Περιγραφή με &amp; &lt; &gt; &quot; &apos; και emoji 😀</cdwalite:subjectTerm>
+      </cdwalite:indexingSubjectSet>
+    </cdwalite:indexingSubjectWrap>
+    <cdwalite:descriptiveNoteWrap>
+      <cdwalite:descriptiveNoteSet>
+        <cdwalite:descriptiveNote>Δημόσιο κείμενο &lt;b&gt;όχι HTML&lt;/b&gt; &amp; &apos;απόστροφοι&apos;</cdwalite:descriptiveNote>
+      </cdwalite:descriptiveNoteSet>
+    </cdwalite:descriptiveNoteWrap>
+    <cdwalite:inscriptionsWrap>
+      <cdwalite:inscriptions>ΑΒΓ &amp; &lt;Δ&gt; &apos;ε&apos;</cdwalite:inscriptions>
+    </cdwalite:inscriptionsWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:rightsWork>© Demo Museum &quot;all rights&quot; &amp; &lt;reserved&gt;</cdwalite:rightsWork>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0004 &amp; &lt;x&gt;</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+      <cdwalite:recordInfoWrap>
+        <cdwalite:recordMetadataDate cdwalite:type="modified">2026-03-10T12:00:00.000Z</cdwalite:recordMetadataDate>
+      </cdwalite:recordInfoWrap>
+    </cdwalite:recordWrap>
+    <cdwalite:resourceWrap>
+      <cdwalite:resourceSet>
+        <cdwalite:linkResource cdwalite:type="document_master" cdwalite:formatResource="application/pdf">https://demo.example.org/api/v1/media-public/demo-museum/med-0004</cdwalite:linkResource>
+        <cdwalite:resourceID cdwalite:type="local">med-0004</cdwalite:resourceID>
+        <cdwalite:resourceType>document</cdwalite:resourceType>
+        <cdwalite:rightsResource>CC BY-SA &amp; &quot;other&quot;</cdwalite:rightsResource>
+      </cdwalite:resourceSet>
+    </cdwalite:resourceWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite e-dimension-text: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>πλαίσιο</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Πλαίσιο με διαστάσεις ως κείμενο</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Άγνωστος</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Άγνωστος</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMeasurements>  ύψος 30 εκ. &amp; πλάτος 20 εκ.  ; length: 40; 5 cm; depth: 3 εκ.; βάρος 2 κιλά</cdwalite:displayMeasurements>
+    <cdwalite:displayMaterialsTech>ξύλο, σκαλιστό</cdwalite:displayMaterialsTech>
+    <cdwalite:indexingMaterialsTechWrap>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="material">
+        <cdwalite:termMaterialsTech>ξύλο</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="technique">
+        <cdwalite:termMaterialsTech>σκαλιστό</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+    </cdwalite:indexingMaterialsTechWrap>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate>1820</cdwalite:earliestDate>
+        <cdwalite:latestDate>1820</cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0005</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0005</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite f-bc-bounds: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>λήκυθος</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Συνθετικό αγγείο π.Χ.</cdwalite:title>
+      </cdwalite:titleSet>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="en">Synthetic BC vessel</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Εργαστήριο Επίδειξης</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Εργαστήριο Επίδειξης</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>εκτελεστής</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech>μελανόμορφη</cdwalite:displayMaterialsTech>
+    <cdwalite:indexingMaterialsTechWrap>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="technique">
+        <cdwalite:termMaterialsTech>μελανόμορφη</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+    </cdwalite:indexingMaterialsTechWrap>
+    <cdwalite:displayCreationDate>480 π.Χ.</cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate>-480</cdwalite:earliestDate>
+        <cdwalite:latestDate>-470</cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0006</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0006</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+      <cdwalite:recordInfoWrap>
+        <cdwalite:recordMetadataDate cdwalite:type="modified">2026-04-01T08:00:00.000Z</cdwalite:recordMetadataDate>
+      </cdwalite:recordInfoWrap>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite g-nameless-actor-forbidden-chars: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>εργαλείο</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Ανώνυμος δημιουργός 😀</cdwalite:title>
+      </cdwalite:titleSet>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="en">Nameless actor</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Εργαστήριο Επίδειξης</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Εργαστήριο Επίδειξης</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>εκτελεστής</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMeasurements>width: 100 cm; height: 30 εκ. cm; depth: 12,5 cm</cdwalite:displayMeasurements>
+    <cdwalite:indexingMeasurementsWrap>
+      <cdwalite:indexingMeasurementsSet>
+        <cdwalite:measurementsSet cdwalite:unit="cm" cdwalite:type="depth" cdwalite:value="12,5"/>
+      </cdwalite:indexingMeasurementsSet>
+    </cdwalite:indexingMeasurementsWrap>
+    <cdwalite:displayMaterialsTech>σίδηρος, σφυρήλατο</cdwalite:displayMaterialsTech>
+    <cdwalite:indexingMaterialsTechWrap>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="material">
+        <cdwalite:termMaterialsTech>σίδηρος</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+      <cdwalite:indexingMaterialsTechSet cdwalite:type="technique">
+        <cdwalite:termMaterialsTech>σφυρήλατο</cdwalite:termMaterialsTech>
+      </cdwalite:indexingMaterialsTechSet>
+    </cdwalite:indexingMaterialsTechWrap>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate>-1</cdwalite:earliestDate>
+        <cdwalite:latestDate>0</cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0007</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+    <cdwalite:indexingSubjectWrap>
+      <cdwalite:indexingSubjectSet>
+        <cdwalite:subjectTerm>Περιγραφή με	tab</cdwalite:subjectTerm>
+      </cdwalite:indexingSubjectSet>
+    </cdwalite:indexingSubjectWrap>
+    <cdwalite:inscriptionsWrap>
+      <cdwalite:inscriptions>ΑΒΓ</cdwalite:inscriptions>
+    </cdwalite:inscriptionsWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0007</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+      <cdwalite:recordInfoWrap>
+        <cdwalite:recordMetadataDate cdwalite:type="modified">2026-04-07T00:00:00.000Z</cdwalite:recordMetadataDate>
+      </cdwalite:recordInfoWrap>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite h-zero-year: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>νόμισμα</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Τεκμήριο του έτους 0</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Άγνωστος</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Άγνωστος</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech></cdwalite:displayMaterialsTech>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate>0</cdwalite:earliestDate>
+        <cdwalite:latestDate>0</cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0008</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0008</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+      <cdwalite:recordInfoWrap>
+        <cdwalite:recordMetadataDate cdwalite:type="modified">2026-04-08T00:00:00.000Z</cdwalite:recordMetadataDate>
+      </cdwalite:recordInfoWrap>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite i-place-languages: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>χάρτης</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Τεκμήριο με τόπους χωρίς ελληνικό όνομα</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Άγνωστος</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Άγνωστος</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech></cdwalite:displayMaterialsTech>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate></cdwalite:earliestDate>
+        <cdwalite:latestDate></cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0009</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0009</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;
+
+exports[`toCdwaLite j-place-sources: snapshot, well-formed, no undefined/null text 1`] = `
+"<cdwalite:cdwalite xmlns:cdwalite="http://www.getty.edu/CDWA/CDWALite"
+                   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xsi:schemaLocation="http://www.getty.edu/CDWA/CDWALite http://www.getty.edu/CDWA/CDWALite/CDWALite-xsd-public-v1-1.xsd">
+  <cdwalite:descriptiveMetadata>
+    <cdwalite:objectWorkTypeWrap>
+      <cdwalite:objectWorkType>χάρτης</cdwalite:objectWorkType>
+    </cdwalite:objectWorkTypeWrap>
+    <cdwalite:titleWrap>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="el" cdwalite:pref="preferred">Τεκμήριο με τόπους από διάφορα λεξιλόγια</cdwalite:title>
+      </cdwalite:titleSet>
+      <cdwalite:titleSet>
+        <cdwalite:title cdwalite:lang="en">Object with places from several vocabularies</cdwalite:title>
+      </cdwalite:titleSet>
+    </cdwalite:titleWrap>
+    <cdwalite:displayCreator>Άγνωστος</cdwalite:displayCreator>
+    <cdwalite:indexingCreatorWrap>
+      <cdwalite:indexingCreatorSet>
+        <cdwalite:nameCreatorSet>
+          <cdwalite:nameCreator>Άγνωστος</cdwalite:nameCreator>
+        </cdwalite:nameCreatorSet>
+        <cdwalite:roleCreator>δημιουργός</cdwalite:roleCreator>
+      </cdwalite:indexingCreatorSet>
+    </cdwalite:indexingCreatorWrap>
+    <cdwalite:displayMaterialsTech></cdwalite:displayMaterialsTech>
+    <cdwalite:displayCreationDate></cdwalite:displayCreationDate>
+    <cdwalite:indexingDatesWrap>
+      <cdwalite:indexingDatesSet>
+        <cdwalite:earliestDate></cdwalite:earliestDate>
+        <cdwalite:latestDate></cdwalite:latestDate>
+      </cdwalite:indexingDatesSet>
+    </cdwalite:indexingDatesWrap>
+    <cdwalite:locationWrap>
+      <cdwalite:locationSet>
+        <cdwalite:locationName>Μουσείο Επίδειξης</cdwalite:locationName>
+        <cdwalite:workID cdwalite:type="inventory-number">DEMO-0010</cdwalite:workID>
+      </cdwalite:locationSet>
+    </cdwalite:locationWrap>
+  </cdwalite:descriptiveMetadata>
+  <cdwalite:administrativeMetadata>
+    <cdwalite:recordWrap>
+      <cdwalite:recordID cdwalite:type="local">DEMO-0010</cdwalite:recordID>
+      <cdwalite:recordType>item</cdwalite:recordType>
+      <cdwalite:recordSource>Μουσείο Επίδειξης</cdwalite:recordSource>
+    </cdwalite:recordWrap>
+  </cdwalite:administrativeMetadata>
+</cdwalite:cdwalite>"
+`;

@@ -1,0 +1,45 @@
+# SPDX-License-Identifier: Apache-2.0
+# SPDX-FileCopyrightText: 2026 NIVO IKE
+#
+# REUSE 3.x metadata for files whose format has no room for a licence comment
+# (JSON, Jest snapshots, checksum lists, the NOTICE file) and for the third-party XML schemas,
+# which keep their OWN licences — they are NOT covered by this package's Apache-2.0 licence.
+# Files with an SPDX header of their own (source, tests, scripts, catalogs, Markdown) need no entry.
+version = 1
+
+[[annotations]]
+path = [
+  "package.json",
+  "package-lock.json",
+  "tsconfig.json",
+  "NOTICE",
+  "test/fixtures/*.json",
+  "test/**/__snapshots__/*.snap",
+  "test/xsd/SHA256SUMS",
+  "test/xsd/SHA256SUMS.*",
+]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 NIVO IKE"
+SPDX-License-Identifier = "Apache-2.0"
+
+# Third-party, unmodified (see NOTICE and test/xsd/README.md).
+[[annotations]]
+path = "test/xsd/lido-1.0/www.lido-schema.org/schema/v1.0/lido-v1.0.xsd"
+precedence = "override"
+SPDX-FileCopyrightText = "2009-2010 ICOM-CIDOC for the Data Harvesting and Interchange Working Group"
+SPDX-License-Identifier = "CC-BY-SA-3.0"
+
+[[annotations]]
+path = [
+  "test/xsd/lido-1.0/www.w3.org/2001/xml.xsd",
+  "test/xsd/lido-1.0/www.w3.org/2001/03/xml.xsd",
+  "test/xsd/lido-1.0/www.w3.org/1999/xlink.xsd",
+]
+precedence = "override"
+SPDX-FileCopyrightText = "World Wide Web Consortium (W3C)"
+SPDX-License-Identifier = "W3C-20150513"
+
+# Not in this repository (fetched into git-ignored folders, never distributed):
+# test/xsd/lido-1.0/schemas.opengis.net/** — Open Geospatial Consortium (test/xsd/fetch-ogc-gml.sh);
+# test/xsd/oai_dc/www.openarchives.org/**, test/xsd/oai_dc/dublincore.org/** — Open Archives
+#   Initiative / DCMI (test/xsd/fetch-oai-dc.sh; owner decision 2026-11-28).

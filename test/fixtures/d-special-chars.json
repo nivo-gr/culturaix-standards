@@ -1,0 +1,31 @@
+{
+  "id": "DEMO-0004 & <x>",
+  "title": { "el": "Κύπελλο «Α&Β» <δοκιμή> \"εισαγωγικά\" 'απόστροφος' 🏛️🚢", "en": "Cup \"A & B\" <test> 'it's' 🎨" },
+  "modifiedAt": "2026-03-10T12:00:00.000Z",
+  "objectType": "κύπελλο & πιατάκι",
+  "description": { "el": "Περιγραφή με & < > \" ' και emoji 😀" },
+  "publicDescription": "Δημόσιο κείμενο <b>όχι HTML</b> & 'απόστροφοι'",
+  "inscription": "ΑΒΓ & <Δ> 'ε'",
+  "material": "πορσελάνη & χρυσός",
+  "technique": "ζωγραφική <χειροποίητη>",
+  "creationDateDisplay": "1900 & μετά",
+  "rights": "© Demo Museum \"all rights\" & <reserved>",
+  "actors": [
+    {
+      "name": { "el": "Ζωγράφος «Ο Δοκιμαστής» & Σία" },
+      "predicate": "P108i_was_produced_by",
+      "crmClass": "E21",
+      "external": { "actorID": "A<&>\"'" }
+    }
+  ],
+  "places": [{ "name": { "el": "Τόπος <&>", "en": "Place 'quoted'" } }],
+  "subjects": ["θέμα & <ετικέτα>"],
+  "resources": [
+    {
+      "id": "med-0004",
+      "url": "https://demo.example.org/api/v1/media-public/demo-museum/med-0004",
+      "mimeType": "application/pdf",
+      "rights": "CC BY-SA & \"other\""
+    }
+  ]
+}

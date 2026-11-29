@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0
+     Copyright 2026 NIVO IKE
+     Offline entry point for validating LIDO 1.0 with xmllint (test fixture; not part of the official schema set).
+     libxml2 de-duplicates xsd:include by resolved URL. lido-v1.0.xsd imports GML through its remote URL while GML's own
+     includes are relative, so going through the catalog alone loads feature.xsd twice (once per URL) and the schema fails
+     to compile with "already exists" errors. Importing the xml and gml namespaces first, by local path, makes every GML
+     include resolve to one local URL; lido-v1.0.xsd's own imports of those namespaces are then skipped by namespace.
+     The remaining remote references (xlink.xsd, xml.xsd from xlink/smil) are resolved offline by catalog.xml.
+     GML 3.1.1 is NOT distributed with this package (see ../README.md); fetch it with ../fetch-ogc-gml.sh. -->
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:import namespace="http://www.w3.org/XML/1998/namespace" schemaLocation="www.w3.org/2001/03/xml.xsd"/>
+  <xsd:import namespace="http://www.opengis.net/gml" schemaLocation="schemas.opengis.net/gml/3.1.1/base/feature.xsd"/>
+  <xsd:import namespace="http://www.lido-schema.org" schemaLocation="www.lido-schema.org/schema/v1.0/lido-v1.0.xsd"/>
+</xsd:schema>

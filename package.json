@@ -1,0 +1,54 @@
+{
+  "name": "culturaix-standards",
+  "version": "0.1.0",
+  "description": "Converters for museum documentation standards: LIDO 1.0, Dublin Core (oai_dc) and CDWA Lite export; LIDO and CSV import; Greek and English date parsing.",
+  "license": "Apache-2.0",
+  "author": "NIVO IKE",
+  "homepage": "https://github.com/nivo-gr/culturaix-standards#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nivo-gr/culturaix-standards.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nivo-gr/culturaix-standards/issues",
+    "email": "info@ni-vo.gr"
+  },
+  "keywords": [
+    "lido",
+    "dublin-core",
+    "oai-pmh",
+    "cdwa-lite",
+    "museum",
+    "cultural-heritage",
+    "metadata"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "NOTICE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.test.json",
+    "test": "jest",
+    "test:xsd": "jest -c jest.xsd.config.js"
+  },
+  "dependencies": {
+    "csv-parse": "^7.0.3",
+    "fast-xml-parser": "^5.12.1"
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^20.19.0",
+    "jest": "^30.3.0",
+    "ts-jest": "^29.4.9",
+    "typescript": "^5.9.3"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "DEMO-0007",
+  "title": { "el": "Ανώνυμος δημιουργός\u0000 \ud800😀", "en": "Nameless actor\u0001" },
+  "modifiedAt": "2026-04-07T00:00:00.000Z",
+  "objectType": "εργαλείο￾",
+  "description": { "el": "Περιγραφή\u000b με\ttab" },
+  "inscription": "ΑΒΓ\u001f\udc00",
+  "material": ["σίδηρος"],
+  "technique": "σφυρήλατο",
+  "earliestDate": -1,
+  "latestDate": 0,
+  "dimensions": [
+    { "dimensions_width": [{ "lang": "el", "text": "100 cm" }] },
+    { "type": "height", "unit": "cm", "value": "30 εκ." },
+    { "type": "depth", "unit": "cm", "value": "12,5" }
+  ],
+  "actors": [
+    { "name": {}, "predicate": "P108i_was_produced_by", "crmClass": "E21", "external": { "viaf": "000000009" } },
+    { "name": { "el": "", "en": "" }, "predicate": "P14i_performed", "crmClass": "E21" },
+    { "name": { "el": "Εργαστήριο Επίδειξης" }, "predicate": "P14i_performed", "crmClass": "E74" }
+  ]
+}

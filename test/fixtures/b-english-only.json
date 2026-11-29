@@ -1,0 +1,9 @@
+{
+  "id": "DEMO-0002",
+  "title": { "en": "English-only print" },
+  "modifiedAt": "2026-02-01T00:00:00.000Z",
+  "objectType": "print",
+  "description": { "en": "A description in English only." },
+  "rights": "public-domain",
+  "actors": [{ "name": { "en": "Unknown Engraver" }, "predicate": "P94i_was_created_by", "crmClass": "E21" }]
+}

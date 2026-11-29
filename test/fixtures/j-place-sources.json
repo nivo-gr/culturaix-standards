@@ -1,0 +1,15 @@
+{
+  "id": "DEMO-0010",
+  "title": { "el": "Τεκμήριο με τόπους από διάφορα λεξιλόγια", "en": "Object with places from several vocabularies" },
+  "objectType": "χάρτης",
+  "places": [
+    { "name": { "el": "Τόπος TGN" }, "external": { "placeID": "https://vocab.getty.edu/tgn/7001393" } },
+    { "name": { "el": "Τόπος Wikidata" }, "external": { "placeID": "https://www.wikidata.org/wiki/Q1524" } },
+    { "name": { "en": "Wikidata entity place" }, "external": { "placeID": "http://www.wikidata.org/entity/Q41" } },
+    { "name": { "en": "Demo gazetteer place" }, "external": { "placeID": "https://gazetteer.example.org/place/264371" } },
+    { "name": { "el": "Δηλωμένο TGN" }, "external": { "placeID": "https://tgn-mirror.example.org/7001393", "tgn": true } },
+    { "name": { "el": "Όρος AAT" }, "external": { "placeID": "http://vocab.getty.edu/aat/300000000" } },
+    { "name": { "el": "Πλαστός host" }, "external": { "placeID": "https://vocab.getty.edu.example.com/tgn/1" } },
+    { "name": { "el": "Τοπικό με σημαία" }, "external": { "placeID": "PL-11", "tgn": true } }
+  ]
+}
